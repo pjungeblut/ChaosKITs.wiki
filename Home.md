@@ -12,6 +12,7 @@ This page lists problems from different online judges that can be solves using c
 
 ## Cut Vertices and Bridges
 * [Network](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=251) (just cut vertices)
+* [Critical Links](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=737) (just bridges)
 
 ## Minimum Spanning Trees
 * [Minimum Spanning Tree](https://open.kattis.com/problems/minspantree)
