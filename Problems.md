@@ -1,1 +1,0 @@
-This page lists problems from different online judges by there topic. They can be used to test the code in this TCR.
