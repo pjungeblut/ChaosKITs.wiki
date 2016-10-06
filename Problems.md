@@ -30,4 +30,9 @@ This page lists problems from different online judges that can be solves using c
 * [Travelling Salesperson 2D](https://open.kattis.com/problems/tsp) (open end task)
 
 # Geometry
+
+## Closest Pair
 * [Closest Pair](https://open.kattis.com/problems/closestpair2)
+
+## Convex Hull
+* [Convex Hull](https://open.kattis.com/problems/convexhull)
