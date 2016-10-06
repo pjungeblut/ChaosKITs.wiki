@@ -28,3 +28,6 @@ This page lists problems from different online judges that can be solves using c
 
 ## TSP
 * [Travelling Salesperson 2D](https://open.kattis.com/problems/tsp) (open end task)
+
+# Geometry
+* [Closest Pair](https://open.kattis.com/problems/closestpair2)
