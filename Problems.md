@@ -16,3 +16,6 @@ This page lists problems from different online judges that can be solves using c
 
 ## Minimum Spanning Trees
 * [Minimum Spanning Tree](https://open.kattis.com/problems/minspantree)
+
+## Flows
+* [Maximum Flow](https://open.kattis.com/problems/maxflow)
