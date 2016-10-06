@@ -22,3 +22,6 @@ This page lists problems from different online judges that can be solves using c
 
 ## Min Cost Max Flows
 * [Minimum Cost Maximum Flow](https://open.kattis.com/problems/mincostmaxflow)
+
+## Maximum Cardinality Bipartite Matching
+* [Elementary Math](https://open.kattis.com/problems/elementarymath)
