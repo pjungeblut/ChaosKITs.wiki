@@ -25,3 +25,6 @@ This page lists problems from different online judges that can be solves using c
 
 ## Maximum Cardinality Bipartite Matching
 * [Elementary Math](https://open.kattis.com/problems/elementarymath)
+
+## TSP
+* [Travelling Salesperson 2D](https://open.kattis.com/problems/tsp) (open end task)
