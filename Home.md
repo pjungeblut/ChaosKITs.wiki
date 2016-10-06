@@ -5,5 +5,8 @@ This page lists problems from different online judges that can be solves using c
 ## 2-SAT
 * [Piece it Together](https://open.kattis.com/problems/pieceittogether) (just yes or no)
 
+## Cut Vertices and Bridges
+* [Network](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=251) (just cut vertices)
+
 ## Minimum Spanning Trees
 * [Minimum Spanning Tree](https://open.kattis.com/problems/minspantree)
