@@ -1,0 +1,12 @@
+# Geometry
+
+## Closest Pair
+* [Closest Pair](https://open.kattis.com/problems/closestpair2)
+
+## Convex Hull
+* [Convex Hull](https://open.kattis.com/problems/convexhull)
+
+## Formulas
+* [Intersecting Lines](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=314) (line intersection)
+* [Intersection](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=127) (line segment intersection)
+
