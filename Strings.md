@@ -1,4 +1,5 @@
 # Strings
 
 ## Suffix Array
-* [Suffix Sorting](https://open.kattis.com/problems/suffixsorting)
+* [Suffix Sorting](https://open.kattis.com/problems/suffixsorting) (simple suffix array)
+* [Repeated Substrings](https://open.kattis.com/problems/substrings) (suffix array and lcp array)
