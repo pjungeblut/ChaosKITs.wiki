@@ -9,3 +9,6 @@
 ## System of Linear Equations
 * [SETI](https://open.kattis.com/problems/seti) (in F_p)
 * [Linear Equation Solver](https://open.kattis.com/problems/equationsolver) (in R)
+
+## Longest Increasing Subsquence
+* [Longest Increasing Subsequence](https://open.kattis.com/problems/longincsubseq)
