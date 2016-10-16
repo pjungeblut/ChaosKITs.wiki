@@ -15,3 +15,6 @@
 
 ## Binomial Coefiicients
 * [Running Steps](https://open.kattis.com/problems/runningsteps)
+
+## Euler's Totien Function
+* [Farey Sequence Length](https://open.kattis.com/problems/farey)
