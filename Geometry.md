@@ -12,4 +12,5 @@
 * [Keeping the Dogs Apart](https://open.kattis.com/problems/dogs) (distance between point and line segment)
 * [Line Segment Distance](https://open.kattis.com/problems/segmentdistance) (distance between two line segments)
 * [Unusual Darts](https://open.kattis.com/problems/unusualdarts) (line segment intersection & area of polygon)
+* [Brocard Point of a Triangle](https://open.kattis.com/problems/brocard) (line segment intersection)
 
