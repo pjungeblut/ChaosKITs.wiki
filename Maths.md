@@ -12,3 +12,6 @@
 
 ## Longest Increasing Subsquence
 * [Longest Increasing Subsequence](https://open.kattis.com/problems/longincsubseq)
+
+## Binomial Coefiicients
+* [Running Steps](https://open.kattis.com/problems/runningsteps)
