@@ -3,6 +3,9 @@
 ## 2-SAT
 * [Piece it Together](https://open.kattis.com/problems/pieceittogether) (just yes or no)
 
+## Strongly Connected Components
+* [Running IMOM](https://open.kattis.com/contests/yjw33h/problems/runningmom)
+
 ## Cut Vertices and Bridges
 * [Network](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=251) (just cut vertices)
 * [Critical Links](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=737) (just bridges)
