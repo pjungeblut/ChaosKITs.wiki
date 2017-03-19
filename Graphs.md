@@ -15,6 +15,7 @@
 
 ## Max Flows
 * [Maximum Flow](https://open.kattis.com/problems/maxflow)
+* [Landscaping](https://open.kattis.com/problems/landscaping) (Minimum Cut)
 
 ## Min Cost Max Flows
 * [Minimum Cost Maximum Flow](https://open.kattis.com/problems/mincostmaxflow)
