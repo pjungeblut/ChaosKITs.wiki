@@ -2,6 +2,7 @@
 
 ## 2-SAT
 * [Piece it Together](https://open.kattis.com/problems/pieceittogether) (just yes or no)
+* [Black Vienna](https://open.kattis.com/problems/blackvienna) (just yes or no)
 
 ## Strongly Connected Components
 * [Running IMOM](https://open.kattis.com/contests/yjw33h/problems/runningmom)
