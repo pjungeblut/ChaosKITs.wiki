@@ -26,3 +26,6 @@
 
 ## TSP
 * [Travelling Salesperson 2D](https://open.kattis.com/problems/tsp) (open end task)
+
+## Lowest Common Ancestor
+* [Lowest Common Ancestor](http://www.spoj.com/problems/LCA/)
